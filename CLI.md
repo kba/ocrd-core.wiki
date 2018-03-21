@@ -20,6 +20,7 @@ Subcommands
   classify-regions  Tag regions with their typographic functionality
   detect-reading-order Detect the reading order of regions within the page(s)
   detect-lines      Detect lines within regions
+  merge             Improve OCR accuracy by combining multiple results
 ```
 
 Help for a specific subcommand:
