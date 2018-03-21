@@ -26,6 +26,10 @@ Have functionality to convert between OCRD-ZIP and METS-XML with a data reposito
 
 ### METS-XML
 
+Support FContent? Extremely inefficient encoding-wise (base64) but compact and standards-compliant.
+
+Mapping between files must be by order within fileGrp (c.f. https://github.com/OCR-D/spec/issues/9 and https://github.com/OCR-D/spec/issues/7). What to do if processing breaks for a single file?
+
 ### OCRD-ZIP
 
 A ZIP archive with a METS file serving as the manifest:
